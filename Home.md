@@ -44,5 +44,6 @@ The following is the list of supported scopes:
 * schemas
 * core
 * processing
+* services
 * logs-reading
 * utils
