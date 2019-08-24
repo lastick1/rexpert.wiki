@@ -48,3 +48,4 @@ The following is the list of supported scopes:
 * logs-reading
 * utils
 * tests
+* tools
