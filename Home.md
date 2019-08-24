@@ -47,3 +47,4 @@ The following is the list of supported scopes:
 * services
 * logs-reading
 * utils
+* tests
